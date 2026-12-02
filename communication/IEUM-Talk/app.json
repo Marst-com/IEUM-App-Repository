@@ -1,10 +1,9 @@
-
 {
   "name": "IEUM Talk",
   "developer": "IEUM",
   "version": "2.0.0",
   "description": "아이디어와 사람을 잇는 Windows 메신저",
   "icon": "icon.png",
-  "installer": "Setup.exe",
-  "sha256": "설치 파일의 실제 SHA-256 해시"
+  "installer": "IEUM Talk Setup 2.0.0.exe",
+  "sha256": "18F482F57861B37DD17830BE38C4A9BD1A6BEE7C979C513DC6C5ED3DDE51D139"
 }
